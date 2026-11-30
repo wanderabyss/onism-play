@@ -2,6 +2,14 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.31.0 - November 30, 2026
+
+Watch downloads live, choose which game downloads first, and see DLSS options in D3DMetal games with MetalFX on.
+
+- **NEW: See and prioritize downloads.** A live speed panel on Get, and Download first for Epic and GOG. Get now shows downloads only.
+- **IMPROVED: DLSS options in MetalFX games.** D3DMetal games with MetalFX on now see NVIDIA NGX; their options and behaviour may change.
+- **FIXED: Licenses, memory readout and engine builds.** Apple's license is shown correctly, the memory peak survives Stop, and engine builds can download Wine again.
+
 ## 2.30.0 - November 24, 2026
 
 See how much memory each game used, find Game Tune settings in five tabs, and use the Rockstar launcher with Epic games. Some Rockstar games don't run yet.
