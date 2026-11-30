@@ -2,6 +2,14 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.32.0 - November 30, 2026
+
+A simpler Play screen, a glass toolbar and sidebar, redesigned Stores and Activity, and achievement checks that ask only about what changed.
+
+- **IMPROVED: A calmer Play screen with macOS 27 glass.** Play is a hero and three rows. Artwork runs under a glass toolbar and sidebar, pages use wide windows, and the Library filters as you type.
+- **NEW: Activity, achievements and Stores.** Click a day to see what you played, search achievements by game, see playtime by store. Checks ask only what changed. Stores is redesigned.
+- **NEW: Metacritic scores for your library.** Looked up in the background: game titles and Steam app IDs go to Steam, GOG product IDs to GOG. Turn it off in Settings, Store accounts.
+
 ## 2.31.0 - November 30, 2026
 
 Watch downloads live, choose which game downloads first, and see DLSS options in D3DMetal games with MetalFX on.
