@@ -2,6 +2,13 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.32.6 - December 1, 2026
+
+The Play banner now fills tall windows instead of leaving them partly empty, and its shading leaves more of the artwork clear.
+
+- **IMPROVED: A bigger Play banner.** In tall windows the banner takes the space the shelves leave free. In other windows it can grow to 640 points, up from 420.
+- **IMPROVED: More artwork, less shadow.** In a tall banner, the dark shading behind the text now stops above it, so more of the artwork shows.
+
 ## 2.32.5 - November 30, 2026
 
 Engine 1 is now built on your Mac from Wine 11.23, stalled GOG downloads restart themselves, and spatial audio speakers light from every stream.
