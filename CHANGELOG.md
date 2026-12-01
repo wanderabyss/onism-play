@@ -2,6 +2,14 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.32.5 - November 30, 2026
+
+Engine 1 is now built on your Mac from Wine 11.23, stalled GOG downloads restart themselves, and spatial audio speakers light from every stream.
+
+- **NEW: Engine 1.0.3 on Wine 11.23.** Built on your Mac from the WineHQ source. It needs Homebrew build tools, asked for first, and takes several minutes. Installed engines are left alone.
+- **FIXED: Stalled GOG downloads restart.** A download that stops advancing restarts and continues from disk, and stops with a Resume message if restarts get nowhere.
+- **FIXED: Spatial audio speakers light up.** When a game opens several surround streams and plays on only one, the monitor and overlay now light the speakers that have sound.
+
 ## 2.32.0 - November 30, 2026
 
 A simpler Play screen, a glass toolbar and sidebar, redesigned Stores and Activity, and achievement checks that ask only about what changed.
