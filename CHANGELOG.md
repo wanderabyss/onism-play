@@ -2,6 +2,14 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.34.1 - December 2, 2026
+
+After a failed launch a game can offer its last working settings, Activity can show earlier weeks and months, and downloads, engine builds and the Engines page are steadier.
+
+- **NEW: Go back to the settings that worked.** After a failed launch, the game page and Game Tune offer to restore the last clean run's engine, graphics and launch options, with Undo.
+- **NEW: Browse earlier weeks and months in Activity.** Arrows beside Week and Month step back through your play history, so a new month no longer looks empty.
+- **IMPROVED: Steadier downloads, engine builds and Engines page.** Download pauses are kept, helper output is no longer lost, Engine 1.x builds check disk space, and Engines cards stay inside their columns.
+
 ## 2.32.8 - December 2, 2026
 
 A failed GOG write is no longer shown as installed, stalled GOG downloads say they are retrying, and the spatial audio monitor follows the stream a game plays on.
