@@ -2,6 +2,14 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.32.8 - December 2, 2026
+
+A failed GOG write is no longer shown as installed, stalled GOG downloads say they are retrying, and the spatial audio monitor follows the stream a game plays on.
+
+- **FIXED: A failed GOG write is not an install.** If the GOG downloader cannot write a file, the game stays unfinished and you are asked to check free disk space and try again.
+- **IMPROVED: Stalled GOG downloads say they are retrying.** The row shows Retrying (n of 3), and after three reruns that get nowhere the install stops and can be resumed.
+- **FIXED: Audio monitor follows the playing stream.** When a game pauses one surround stream and plays on another, the monitor and overlay move to the stream that is playing.
+
 ## 2.32.6 - December 1, 2026
 
 The Play banner now fills tall windows instead of leaving them partly empty, and its shading leaves more of the artwork clear.
