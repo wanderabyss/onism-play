@@ -2,6 +2,12 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.38.2 - December 5, 2026
+
+The Wine source link in Settings → Credits → View licenses now names the archive for the version you run. The 2.38.0 and 2.38.1 notices named the 2.21.0 archive.
+
+- **FIXED: The licenses notice links this version's Wine source.** It now names the source archive for the version you run, and packaging stops if a copy of the notice would name another version's archive.
+
 ## 2.38.1 - December 5, 2026
 
 After a failed launch, Explain now lists what to try, shows the log line it relied on as written, and leads with the store's repair for a missing file.
