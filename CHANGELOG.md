@@ -2,6 +2,14 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.38.0 - December 5, 2026
+
+Epic and GOG games show updates and can be updated, checked and repaired. A failed launch can offer an Explain written on this Mac, and the last good run's frame rate can show.
+
+- **NEW: Updates, verify and repair for Epic and GOG games.** A game's page shows when the store has an update and can update it; Play asks first. Epic can verify and repair its files, and GOG can repair.
+- **NEW: Explain a failed launch.** After a failed launch, Game Tune can say in two sentences what the log shows, written on this Mac by Apple Intelligence or a local Ollama model you choose.
+- **NEW: See how the last good run performed.** With Metal HUD metrics on, the settings-that-worked card and Game Tune show the last good run's frame rate.
+
 ## 2.34.1 - December 2, 2026
 
 After a failed launch a game can offer its last working settings, Activity can show earlier weeks and months, and downloads, engine builds and the Engines page are steadier.
