@@ -2,6 +2,12 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.38.3 - December 5, 2026
+
+Settings → Credits now says Legendary is included in the app, names the bundled 0.21.1 release and links the official legendary-gl project.
+
+- **FIXED: The Legendary credit matches what ships.** It said Legendary was downloaded when first needed and linked another project. It now says it is included in the app, names 0.21.1 and links legendary-gl.
+
 ## 2.38.2 - December 5, 2026
 
 The Wine source link in Settings → Credits → View licenses now names the archive for the version you run. The 2.38.0 and 2.38.1 notices named the 2.21.0 archive.
