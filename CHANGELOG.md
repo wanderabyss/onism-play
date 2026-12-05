@@ -2,6 +2,14 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.38.1 - December 5, 2026
+
+After a failed launch, Explain now lists what to try, shows the log line it relied on as written, and leads with the store's repair for a missing file.
+
+- **IMPROVED: Explain lists what to try next.** The card lists general steps in Onism Play's own words, not the model's, including when no failure shows in the log. A log filtered by a launch option is named first.
+- **IMPROVED: Explain shows the log line as written, and repair first.** "Based on" shows the log line with its original quotes and slashes. For a missing file in an installed Epic or GOG game, Verify and repair (Repair for GOG) is the first step.
+- **FIXED: Explain no longer guesses from Onism Play's own lines.** When the only evidence is a line Onism Play wrote, such as the exit line, the card shows a not-clear area and general steps instead of a guessed area.
+
 ## 2.38.0 - December 5, 2026
 
 Epic and GOG games show updates and can be updated, checked and repaired. A failed launch can offer an Explain written on this Mac, and the last good run's frame rate can show.
