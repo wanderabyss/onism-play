@@ -2,6 +2,14 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.39.0 - December 6, 2026
+
+Quitting right after an update no longer empties the library, and failed launches keep a masked log for 3 days ready to share.
+
+- **NEW: A failed launch's log is kept for 3 days to share.** A masked copy of a failed launch's log is kept for 3 days. Game Tune's Last launch card offers Share log… and Show in Finder.
+- **FIXED: Explain works with Ollama thinking models, and GOG Repair finishes.** Ollama thinking models now answer instead of returning nothing, and GOG Repair no longer loops on games with support files.
+- **FIXED: Updating no longer empties the library.** Quitting in the first seconds, as after an update restart, saved an empty game list. The library is now never saved before it is read, and is saved on quit with no window open.
+
 ## 2.38.3 - December 5, 2026
 
 Settings → Credits now says Legendary is included in the app, names the bundled 0.21.1 release and links the official legendary-gl project.
