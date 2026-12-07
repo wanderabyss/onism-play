@@ -2,6 +2,14 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.39.3 - December 6, 2026
+
+A GOG repair shows "Checking files… N%" instead of sitting at 0%, and hero art is cropped evenly from both sides in a narrow window.
+
+- **FIXED: GOG Repair no longer looks stuck while it checks files.** Downloads, the game page, the library tile and the File check card show "Checking files… N%", measured from what GOG's helper reads.
+- **FIXED: Hero art no longer loses its left side in a narrow window.** Hero art is cropped evenly from both sides, so a centred title stays whole, and a game page's header is taller in a wide window.
+- **IMPROVED: A running file check is a neutral card.** The accent stays on the card's icon and progress bar, and its Cancel stops a repair's check.
+
 ## 2.39.0 - December 6, 2026
 
 Quitting right after an update no longer empties the library, and failed launches keep a masked log for 3 days ready to share.
