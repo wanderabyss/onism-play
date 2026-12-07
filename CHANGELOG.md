@@ -2,6 +2,14 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.39.15 - December 7, 2026
+
+A fixed sidebar and a new Stores page, and store launchers now close with Onism Play.
+
+- **NEW: A new Stores page.** Each store has a card with art from your own games, and a Controllers menu sits before TV Mode.
+- **IMPROVED: One fixed sidebar.** Engines, Graphics and Controllers are in Settings, each game is tuned on its own page, and Library opens on Installed.
+- **FIXED: Launchers and Steam stay out of the way.** Quitting closes the store launchers when no game is running, and syncing another store no longer opens Steam.
+
 ## 2.39.3 - December 6, 2026
 
 A GOG repair shows "Checking files… N%" instead of sitting at 0%, and hero art is cropped evenly from both sides in a narrow window.
