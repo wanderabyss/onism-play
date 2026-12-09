@@ -2,6 +2,14 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.40.0 - December 9, 2026
+
+Epic and GOG games show a trophy pop-up when you unlock an achievement, and GOG games now record their achievements.
+
+- **NEW: Trophy pop-ups for Epic and GOG games.** A trophy card appears over the game when you unlock an achievement, tinted by its rarity. The store is asked every 30 seconds, so it can arrive a little late.
+- **NEW: GOG achievements are recorded.** Comet, an open-source helper downloaded on your first GOG launch, records unlocks on your account. GOG GALAXY is not needed.
+- **FIXED: Steam overlay and the Settings menu.** Steam's in-game overlay loads again for games started through Steam, and the Onism Play menu lists Settings once.
+
 ## 2.39.15 - December 7, 2026
 
 A fixed sidebar and a new Stores page, and store launchers now close with Onism Play.
