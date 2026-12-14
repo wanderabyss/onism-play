@@ -2,6 +2,21 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.46.0 - December 13, 2026
+
+Onism Play fixes common problems by itself, each store can use its own engine, achievements become cards, and Overview and Sessions are redesigned.
+
+- **NEW: Fix problems automatically.** A new switch in Settings → Diagnostics & firewall → Problems, on by default. When something fails, Onism Play tries one fix and says what it changed.
+- **NEW: A failed launch is retried once.** Onism Play returns to the settings that last worked, or switches graphics, and starts the game again, with Undo on the game page. A failed fix isn't tried again.
+- **NEW: .NET when a game needs it.** A game that fails because it is a .NET program gets Wine Mono installed into its environment and starts again, unless an engine used there already includes it.
+- **NEW: Engine repair and downloads that recover.** A pinned engine with missing files is repaired from a copy on this Mac. Epic and GOG downloads retry after connection drops and resume after a quit.
+- **NEW: An engine for each store.** Each store's page has an Engine menu for its games, launcher and Steam itself. Ubisoft, EA and Rockstar list only D3DMetal or DXMT engines.
+- **NEW: Libraries sync on their own.** Each store's page shows when its library last synced, and libraries refresh every 30 minutes when no game, download or other sync is under way.
+- **NEW: Achievement cards you can sort and open.** Showcase or Tiles cards, sorted by Earned, Rarity or Grade, filtered by tier or Not earned, with a detail sheet and Platinum effects.
+- **IMPROVED: Redesigned Overview and Sessions tabs.** Totals across the top, weekly and weekday play charts, sessions grouped by month, and the latest and rarest achievements as cards.
+- **IMPROVED: Richer trophies and steadier store helpers.** Tier colours, Steam global rarity and full-size GOG and Epic art. Comet is retried if it stops as it starts, and expired Epic and GOG sign-ins are renewed.
+- **FIXED: Trophy pop-ups and quitting.** The GOG trophy status no longer lingers, a trophy isn't announced twice, and no game can start while Onism Play is quitting.
+
 ## 2.40.0 - December 9, 2026
 
 Epic and GOG games show a trophy pop-up when you unlock an achievement, and GOG games now record their achievements.
