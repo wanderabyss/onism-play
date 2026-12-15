@@ -2,6 +2,20 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.47.0 - December 15, 2026
+
+TV Mode now fits screens from 720p to 4K and shows your achievements. Progress bars are neutral, not red, and several memory and audio fixes land.
+
+- **NEW: Achievements in TV Mode.** The TV home screen shows how many you've earned and your latest unlock. A new Achievements button opens them full screen with All, Not earned and Earned filters.
+- **IMPROVED: TV Mode fits 720p to 4K.** Text, buttons, spacing and art are sized to the screen, and the text is a little lighter. If full screen does not finish, TV Mode fills the screen anyway.
+- **IMPROVED: Readable TV home screen.** Titles, the header and the shelf stay readable over bright art, logos and text. Wide background art is sharper and fades into black.
+- **IMPROVED: Neutral progress colour.** Progress bars, the achievement check's ring and the icons and pills for work in progress are no longer red, so running work doesn't look like a failure.
+- **IMPROVED: Differentiate without colour.** With this macOS setting on, the idle menu-bar mark is hollow, a held bumper or clicked stick is marked by shape, and the chosen trophy tier has a heavier outline.
+- **IMPROVED: GOG helper 1.4.1.** A failed write keeps the files that finished, so trying again doesn't start over, and cancelled downloads stop more cleanly. The updater is now Sparkle 2.11.0.
+- **FIXED: Easier to read in light mode.** Warnings, the controller test's messages and small details such as version numbers and shortcut hints use darker text. Explanations status pills stay on one line.
+- **FIXED: Finished spatial sounds are released.** With spatial audio, a moving sound that has ended is released right away instead of being kept until the game lets go of it.
+- **FIXED: Less left running in long sessions.** A failed Epic download leaves no background check running, and closing Add Game stops its installer check. Very long helper lines no longer grow memory.
+
 ## 2.46.0 - December 13, 2026
 
 Onism Play fixes common problems by itself, each store can use its own engine, achievements become cards, and Overview and Sessions are redesigned.
