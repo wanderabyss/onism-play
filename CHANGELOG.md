@@ -2,6 +2,18 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.47.5 - December 18, 2026
+
+Closes the December audit follow-up: safer saves and installers, spatial audio recovery, display restore after a crash, and a software bill of materials.
+
+- **FIXED: Cloud saves and installers.** Cloud saves no longer follow a folder link out of the bottle, a failed restore keeps the live save, and SHA-1 installer signatures are refused unless the exact file is allowed.
+- **FIXED: Quit, game links and updates.** Quitting stops the helpers cleanly, Welcome no longer greys out its own sheets, game links reach the right window, and the updater no longer depends on a window.
+- **FIXED: Spatial audio recovery.** Spatial audio rebuilds its sounds after an engine restart, the head-tracking helper works from paths with spaces, and the audio bed no longer waits on a lock.
+- **NEW: Display restore after a crash.** The app records the display mode it changes and puts it back at the next launch, but never while the earlier game is still running.
+- **IMPROVED: A faster library.** Screens no longer read files while they draw, downloads share one progress stream, and the library code is split into smaller parts.
+- **IMPROVED: One tuning table for desktop and TV.** Desktop and TV Mode use the same setting names and help text, and the OptiScaler switch locks while a game is starting.
+- **IMPROVED: Release checks.** Each release carries a software bill of materials, release notes come from one notes file, and every test suite runs without touching real data.
+
 ## 2.47.0 - December 15, 2026
 
 TV Mode now fits screens from 720p to 4K and shows your achievements. Progress bars are neutral, not red, and several memory and audio fixes land.
