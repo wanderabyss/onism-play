@@ -2,6 +2,21 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.48.0 - December 19, 2026
+
+Safer profiles and bottle actions, better TV Mode and Welcome, save snapshots, a trophy summary, a Calendar tab, storage cleanup and a disk chart in Downloads.
+
+- **FIXED: A game keeps its own profile and logs.** OptiScaler, Return and TV Mode save a profile only for the game on screen. Logs opens that game's newest log, and another game's diagnosis is dropped.
+- **FIXED: Safer bottle, download and save actions.** Reset bottle refuses while a game or its wineserver runs. A failed download keeps its own error, a paused row says Resume, and a local save copy reads On this Mac, not Synced.
+- **FIXED: Shortcuts and sign-in.** Reserved shortcuts such as Command-Q are refused and clashes are shown. A pasted Epic authorizationCode= address works, web sign-in can be retried, and Open Steam runs Wine.
+- **FIXED: TV Mode, Welcome and window shortcuts.** TV Mode offers the update choices for outdated Epic and GOG games, and overlays block clicks behind them. Welcome fits at 150%, and shortcuts bring the window forward.
+- **NEW: More on the game page.** Create an app shortcut for a game, keep and restore save snapshots, see frame pacing and stalls from the last log, set the DXMT scale, and choose Command keys per game.
+- **NEW: Command palette, Now Playing and library tools.** The palette can enter TV Mode, open logs, stop or focus a game and jump to a store. Now Playing shows the game's art, and the library can edit custom games and multi-select.
+- **NEW: Storage, queue and Activity.** Settings shows what uses storage, with a cleanup for each, and removes engines one by one. Downloads can be reordered. Activity has a filterable, exportable Sessions list.
+- **NEW: A trophy summary and a Calendar tab.** Achievements open with a trophy summary, and game pages show up to three rarest earned trophies. A Calendar tab shows time played per day and the games on the picked day.
+- **NEW: A Mac check and display notices.** Settings checks Apple Silicon, macOS, free disk and memory. A launch shows the display notices it used to drop.
+- **IMPROVED: A narrower spatial audio overlay and a disk chart.** The PHASE overlay is narrower and keeps one size as audio changes. Downloads shows disk space as a pie chart and works out time left from the measured speed.
+
 ## 2.47.5 - December 18, 2026
 
 Closes the December audit follow-up: safer saves and installers, spatial audio recovery, display restore after a crash, and a software bill of materials.
