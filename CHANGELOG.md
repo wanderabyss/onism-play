@@ -2,6 +2,21 @@
 
 User-facing release notes for Onism Play. Downloads: https://play.onism.ai/download/
 
+## 2.50.0 - December 26, 2026
+
+A 3D Library view, short game descriptions from AI on your Mac or a cloud provider you choose, game details from the web, sorting by score and size, and less memory for game art.
+
+- **NEW: 3D Library.** A list of your games beside a large 3D case of the selected one, with Play, a short description and its achievements. It is the starting view unless you picked another.
+- **NEW: Short game descriptions.** If Apple Intelligence is on, it shortens long store texts on your Mac. Or use Gemini, OpenAI or Claude with your own API key; your provider bills you.
+- **NEW: Game details from the web.** With Claude or OpenAI, picking a game in the 3D Library looks up time to beat, age rating and play modes, with links to the sources. On unless you turn it off.
+- **NEW: Explain a failed launch with a cloud provider.** Used only if you choose one and press Explain. Read the text first with Show what's sent. Names and sign-in details are masked, but some personal details may remain.
+- **NEW: You decide when your provider is asked.** Automatically when you select a game, or only when you ask. One button gets what is missing for all installed games. API keys are saved in the macOS Keychain.
+- **NEW: Scores, sizes and filters.** Sort by Metacritic or size, or filter by achievements. Store pages show Steam player ratings for games without a score, and open on your installed games if you have any.
+- **IMPROVED: Sidebar and Play page.** Steam, Epic Games and GOG have their own sidebar entries with the number of installed games. The featured game on Play has a larger title and, if known, its Metacritic score.
+- **IMPROVED: Less memory for game art.** Tiles and rows load art at the size they are drawn. Starting a game clears artwork from memory and keeps little until it ends.
+- **FIXED: Steam page and Table selection.** Close Steam shows only while Steam is open, and Open Steam can bring back its window. In Table, a click on empty space no longer clears the games you ticked.
+- **FIXED: Right game details for titles in other scripts.** A new lookup no longer gives a title in Japanese or another non-Latin script another game's Steam details. A wrong match saved earlier can stay up to 30 days.
+
 ## 2.48.0 - December 19, 2026
 
 Safer profiles and bottle actions, better TV Mode and Welcome, save snapshots, a trophy summary, a Calendar tab, storage cleanup and a disk chart in Downloads.
